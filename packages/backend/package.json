@@ -8,10 +8,13 @@
     "check-types": "tsc --noEmit -p convex"
   },
   "dependencies": {
-    "convex": "^1.31.2"
+    "convex": "^1.31.2",
+    "mssql": "^11.0.1"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
+    "@types/mssql": "^12.3.0",
+    "@types/node": "22.15.3",
     "typescript": "5.9.2"
   }
 }
