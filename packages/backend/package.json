@@ -2,6 +2,9 @@
   "name": "@repo/backend",
   "type": "module",
   "private": true,
+  "exports": {
+    "./convex/*": "./convex/*"
+  },
   "scripts": {
     "dev": "convex dev",
     "setup": "convex dev --until-success",
